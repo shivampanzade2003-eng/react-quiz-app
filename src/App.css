@@ -1,0 +1,31 @@
+.container {
+  max-width: 500px;
+  margin: 50px auto;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  text-align: center;
+}
+
+.option {
+  display: block;
+  margin: 10px 0;
+}
+
+button {
+  margin-top: 15px;
+  padding: 8px 16px;
+}
+
+button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+.result {
+  text-align: center;
+}
